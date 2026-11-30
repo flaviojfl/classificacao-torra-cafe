@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+*.mp4
+.env
+kaggle.json
+roteiro_video.md

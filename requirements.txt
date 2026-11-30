@@ -1,0 +1,6 @@
+numpy
+opencv-python<5
+scikit-learn
+matplotlib
+pytest
+ruff
